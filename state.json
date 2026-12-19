@@ -1,14 +1,14 @@
 {
   "Site A": {
     "alerted_down": true,
-    "consecutive_failures": 3498,
-    "last_fail": "2026-12-19T13:11:30+00:00",
+    "consecutive_failures": 3499,
+    "last_fail": "2026-12-19T17:39:48+00:00",
     "last_up": null
   },
   "Site B": {
     "alerted_down": true,
-    "consecutive_failures": 3498,
-    "last_fail": "2026-12-19T13:11:30+00:00",
+    "consecutive_failures": 3499,
+    "last_fail": "2026-12-19T17:39:48+00:00",
     "last_up": null
   }
 }
